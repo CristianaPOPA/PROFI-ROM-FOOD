@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Profi Rom Food S.R.L.</title>
+  <meta name="description" content="Formular de contact cu Nume, Email, Subiect, Mesaj. Stilizat, fără funcționalitate de backend." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <header>
+    <div class="wrapper header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.png" alt="Logo POPA IOANA-CRISTIANA" width="80" height="80" />
+        <span>POPA IOANA-CRISTIANA</span>
+      </a>
+      <nav aria-label="Meniu principal">
+        <ul>
+          <li><a href="index.html">Acasă</a></li>
+          <li><a href="projects.html">Proiecte</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <section aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <div class="card">
+        <form action="#" method="post" novalidate>
+          <div>
+            <label for="nume">Nume</label>
+            <input id="nume" name="nume" type="text" placeholder="Numele tău" required>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="exemplu@domeniu.ro" required>
+          </div>
+          <div>
+            <label for="subiect">Subiect</label>
+            <input id="subiect" name="subiect" type="text" placeholder="Subiectul mesajului" required>
+          </div>
+          <div>
+            <label for="mesaj">Mesaj</label>
+            <textarea id="mesaj" name="mesaj" placeholder="Scrie mesajul aici..." required></textarea>
+          </div>
+          <button class="btn" type="submit">Trimite</button>
+        </form>
+        <p style="margin-top:12px; color:var(--muted)">
+          * Acesta este un proiect pentru facultatea de Stiinte Economice si Administrarea Afacerilor Transilvania Brasov; butonul nu trimite datele. Pentru funcționalitate reală este necesar un backend sau un serviciu de formulare.
+        </p>
+      </div>
+
+      <div class="card" style="margin-top:16px">
+        <h3>Informații suplimentare</h3>
+        <p><strong>Adresă:</strong> Str. Exemplu nr. 123, București</p>
+        <p><strong>Email:</strong> <a href="mailto:contact@profiromfood.ro">contact@profiromfood.ro</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrapper footer-inner">
+      <small>&copy; <span id="year"></span> Profi Rom Food S.R.L.</small>
+      <div class="social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

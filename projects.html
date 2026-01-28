@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Proiecte — Profi Rom Food S.R.L.</title>
+  <meta name="description" content="Proiecte demonstrative — carduri cu imagini, titluri, descrieri și link Detalii." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <header>
+    <div class="wrapper header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/project4_locale.png" alt="Logo POPA IOANA-CRISTIANA" width="80" height="80" />
+        <span>POPA IOANA-CRISTIANA</span>
+      </a>
+      <nav aria-label="Meniu principal">
+        <ul>
+          <li><a href="index.html">Acasă</a></li>
+          <li><a href="projects.html" aria-current="page">Proiecte</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <section aria-labelledby="proj-title">
+      <h2 id="proj-title">Proiecte</h2>
+      <div class="projects-grid">
+        <!-- 4+ proiecte fictive -->
+        <article class="card project-card">
+          <img src="img/project1.png" alt="Card proiect: Distribuție regională" width="800" height="600" />
+          <h3>Distribuție regională</h3>
+          <p>Optimizare rute și timpi de livrare pentru județele limitrofe.</p>
+          <a href="#" aria-label="Detalii proiect Distribuție regională">Detalii</a>
+        </article>
+
+        <article class="card project-card">
+          <img src="img/project2.png" alt="Card proiect: Raion mezeluri" width="800" height="600" />
+          <h3>Raion mezeluri</h3>
+          <p>Standardizare vitrine, trasabilitate și instruirea personalului.</p>
+          <a href="#" aria-label="Detalii proiect Raion mezeluri">Detalii</a>
+        </article>
+
+        <article class="card project-card">
+          <img src="img/project3.png" alt="Card proiect: Magazine partener" width="800" height="600" />
+          <h3>Magazine partener</h3>
+          <p>Integrare stocuri și rapoarte vânzări pentru parteneri locali.</p>
+          <a href="#" aria-label="Detalii proiect Magazine partener">Detalii</a>
+        </article>
+
+        <article class="card project-card">
+          <img src="img/project4.png" alt="Card proiect: Produse locale" width="800" height="600" />
+          <h3>Produse locale</h3>
+          <p>Selecție furnizori locali și etichetare clară a originii.</p>
+          <a href="#" aria-label="Detalii proiect Produse locale">Detalii</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrapper footer-inner">
+      <small>&copy; <span id="year"></span> Profi Rom Food S.R.L.</small>
+      <div class="social">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

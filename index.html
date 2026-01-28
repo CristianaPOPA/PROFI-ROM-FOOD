@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>POPA Ioana-CRISTIANA — Profi Rom Food S.R.L.</title>
+  <meta name="description" content="Site de prezentare pentru Profi Rom Food S.R.L. — proiect demonstrativ." />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Font Awesome pentru iconițe sociale -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <header>
+    <div class="wrapper header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.png" alt="Logo POPA Ioana-CRISTIANA" width="80" height="80" />
+        <span>POPA IOANA-CRISTIANA</span>
+      </a>
+      <nav aria-label="Meniu principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Acasă</a></li>
+          <li><a href="projects.html">Proiecte</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <!-- HERO cu Grid (2 coloane) -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="card">
+        <h1 id="hero-title">Profi Rom Food S.R.L. — calitate și prospețime</h1>
+        <p>Companie cu experiență în distribuția și comercializarea produselor alimentare. Oferim soluții rapide, sigure și orientate către client.</p>
+        <p>
+          <a class="btn" href="projects.html">Vezi proiecte</a>
+          <a class="btn btn-outline" href="contact.html" style="margin-left:8px">Contact</a>
+        </p>
+      </div>
+      <figure>
+        <img src="https://images.pexels.com/photos/7451917/pexels-photo-7451917.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Imagine sugestivă cu Profi Rom Food — depozit și produse" width="1200" height="800" />
+        <figcaption class="sr-only">Vizual cu depozit și produse alimentare.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Despre noi -->
+    <section aria-labelledby="about-title">
+      <h2 id="about-title">Despre noi</h2>
+      <div class="card">
+        <p><strong>Profi Rom Food S.R.L.</strong> are o echipă cu experiență în logistică, vânzări și relații cu clienții. Abilitățile noastre includ aprovizionare eficientă, mentenanță a lanțului de frig și respectarea standardelor de calitate. Colaborăm cu parteneri de încredere și livrăm constant produse proaspete.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrapper footer-inner">
+      <small>&copy; <span id="year"></span> Profi Rom Food S.R.L.</small>
+      <div class="social" aria-label="Rețele sociale">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
